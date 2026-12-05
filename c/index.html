@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; media-src https://files.catbox.moe">
+<meta name="referrer" content="no-referrer">
+<title>Clip RESCREEN</title>
+<link rel="icon" href="../img/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="clip.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="https://github.com/bykalry/RESCREEN-App"><img src="../img/logo.svg" alt="RESCREEN" width="151" height="40"></a>
+  <a class="get" href="https://github.com/bykalry/RESCREEN-App/releases/latest">Télécharger RESCREEN</a>
+</header>
+<main>
+  <div class="stage">
+    <video id="v" controls playsinline preload="metadata" hidden></video>
+    <p id="msg" class="msg" hidden></p>
+  </div>
+  <div class="meta">
+    <h1 id="t">Clip</h1>
+    <div class="actions" id="actions" hidden>
+      <button type="button" id="copy" class="ghost">Copier le lien</button>
+      <a id="dl" class="ghost" rel="noopener">Ouvrir la vidéo</a>
+    </div>
+  </div>
+  <p class="foot">Enregistré avec RESCREEN : les dernières secondes de ton écran, en une touche. Gratuit, pour Windows.</p>
+</main>
+<script src="clip.js"></script>
+</body>
+</html>
