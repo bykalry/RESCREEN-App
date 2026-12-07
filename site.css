@@ -1,0 +1,209 @@
+:root {
+  --bg: #0E0F12;
+  --card: #16181D;
+  --line: #262A31;
+  --text: #ECEEF1;
+  --muted: #8E939C;
+  --lime: #B8FF2E;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 17px/1.55 "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+img { display: block; max-width: 100%; height: auto; }
+a { color: inherit; }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--lime); outline-offset: 3px; border-radius: 6px; }
+h1, h2 {
+  font-family: "Segoe UI Variable Display", "Segoe UI", system-ui, sans-serif;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+  margin: 0 0 16px;
+  text-wrap: balance;
+}
+h1 { font-size: clamp(38px, 5.4vw, 68px); }
+h2 { font-size: clamp(28px, 3.4vw, 42px); }
+p { margin: 0 0 16px; max-width: 62ch; }
+kbd {
+  font: 600 0.82em/1 "Segoe UI", system-ui, sans-serif;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-bottom-width: 3px;
+  border-radius: 7px;
+  padding: 4px 8px;
+  white-space: nowrap;
+}
+
+/* barre du haut */
+.top {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  padding: 14px clamp(16px, 4vw, 48px);
+  background: rgb(14 15 18 / 0.86);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--line);
+}
+.brand img { height: 30px; width: auto; }
+.top nav { display: flex; gap: 24px; margin-right: auto; }
+.top nav a { color: var(--muted); text-decoration: none; font-size: 15px; }
+.top nav a:hover { color: var(--text); }
+@media (max-width: 760px) { .top nav { display: none; } .top .get { margin-left: auto; } }
+
+.get {
+  display: inline-block;
+  background: var(--lime);
+  color: var(--bg);
+  font-weight: 700;
+  text-decoration: none;
+  border-radius: 12px;
+  transition: filter 0.15s;
+}
+.get:hover { filter: brightness(1.08); }
+.get.small { padding: 9px 18px; font-size: 15px; }
+.get.big { padding: 16px 30px; font-size: 18px; }
+.ghost {
+  display: inline-block;
+  border: 1px solid var(--line);
+  background: var(--card);
+  text-decoration: none;
+  padding: 11px 20px;
+  border-radius: 12px;
+}
+.ghost:hover { border-color: #3A3F48; }
+.meta { color: var(--muted); font-size: 14px; margin-top: 14px; }
+.sub, .text p { color: var(--muted); }
+
+main > section { padding: clamp(56px, 9vw, 120px) clamp(16px, 5vw, 64px); max-width: 1320px; margin: 0 auto; }
+
+/* accroche : le jeu, la carte de RESCREEN, la boucle */
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: clamp(32px, 5vw, 72px);
+  align-items: center;
+}
+.lead { font-size: 19px; color: var(--muted); margin-bottom: 30px; }
+.screen { position: relative; margin: 0; }
+.screen .game {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 16px;
+  border: 1px solid var(--line);
+}
+.screen .note { position: absolute; top: 4.5%; left: 3%; width: 46%; filter: drop-shadow(0 8px 24px rgb(0 0 0 / 0.5)); }
+.screen.small .note { width: 52%; }
+.screen .rec { position: absolute; top: 4.5%; right: 3%; width: 26%; }
+.buffer { display: flex; gap: 6px; margin-top: 16px; height: 30px; }
+.tape {
+  flex: 1;
+  border-radius: 8px;
+  background: repeating-linear-gradient(90deg, var(--card) 0 10px, #1E2128 10px 12px);
+  border: 1px solid var(--line);
+}
+.slice {
+  width: 22%;
+  border-radius: 8px;
+  background: var(--lime);
+  color: var(--bg);
+  font-weight: 700;
+  font-size: 14px;
+  display: grid;
+  place-items: center;
+  animation: detach 2.4s cubic-bezier(0.2, 0.8, 0.2, 1) 0.4s both;
+}
+@keyframes detach { from { transform: translateX(-14px); opacity: 0.25; } to { transform: none; opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .slice { animation: none; } }
+figcaption { color: var(--muted); font-size: 14px; margin-top: 10px; }
+@media (max-width: 900px) { .hero { grid-template-columns: 1fr; } }
+
+/* jeux */
+.games h2, .games .sub { text-align: center; margin-left: auto; margin-right: auto; }
+.shelf {
+  list-style: none;
+  padding: 0;
+  margin: 40px 0 0;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+}
+@media (max-width: 760px) { .shelf { grid-template-columns: repeat(2, 1fr); } }
+.shelf img { width: 100%; border-radius: 10px; border: 1px solid var(--line); }
+
+/* fonctions : texte et capture en alternance */
+.features { display: grid; gap: clamp(64px, 9vw, 120px); }
+.features article, .cloud {
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 7fr);
+  gap: clamp(28px, 5vw, 64px);
+  align-items: center;
+}
+.features article:nth-child(even) .text { order: 2; }
+.features article > img, .cloud > img, .specs > img {
+  border-radius: 14px;
+  border: 1px solid var(--line);
+  box-shadow: 0 30px 60px -30px rgb(0 0 0 / 0.7);
+}
+@media (max-width: 900px) {
+  .features article, .cloud { grid-template-columns: 1fr; }
+  .features article:nth-child(even) .text { order: 0; }
+}
+
+.cloud { border-top: 1px solid var(--line); }
+
+/* léger */
+.specs dl {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 28px;
+  margin: 32px 0 48px;
+}
+.specs dt { font-weight: 700; font-size: 19px; margin-bottom: 6px; }
+.specs dt::before { content: ""; display: inline-block; width: 10px; height: 10px; border-radius: 3px; background: var(--lime); margin-right: 10px; }
+.specs dd { margin: 0; color: var(--muted); }
+
+/* installer */
+.install { text-align: center; border-top: 1px solid var(--line); }
+.install ol {
+  list-style: none;
+  counter-reset: step;
+  padding: 0;
+  margin: 36px auto 40px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+  max-width: 980px;
+  text-align: left;
+}
+.install li {
+  counter-increment: step;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 22px;
+  color: var(--muted);
+}
+.install li::before { content: counter(step); display: block; color: var(--lime); font-weight: 700; font-size: 28px; margin-bottom: 8px; }
+.install li strong { color: var(--text); }
+.install .meta { margin-left: auto; margin-right: auto; }
+
+footer {
+  border-top: 1px solid var(--line);
+  padding: 32px clamp(16px, 5vw, 64px) 48px;
+  max-width: 1320px;
+  margin: 0 auto;
+  color: var(--muted);
+  font-size: 13px;
+}
+footer img { margin-bottom: 14px; }
+footer p { max-width: 90ch; }
