@@ -4,7 +4,7 @@ fetch("https://api.github.com/repos/bykalry/RESCREEN-App/releases/latest")
   .then((rel) => {
     const exe = rel?.assets?.find((a) => a.name === "RESCREEN-setup.exe");
     if (!exe) return;
-    const meta = document.getElementById("meta");
-    meta.textContent = `Version ${rel.tag_name.replace(/^v/, "")} · ${Math.round(exe.size / 1e6)} Mo · Windows 10 et 11 · gratuit, sans pub`;
+    const text = `Version ${rel.tag_name.replace(/^v/, "")} · ${Math.round(exe.size / 1e6)} Mo · Windows 10 et 11 · gratuit, sans pub`;
+    document.querySelectorAll("[data-version]").forEach((el) => (el.textContent = text));
   })
   .catch(() => {});

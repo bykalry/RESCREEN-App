@@ -7,130 +7,111 @@
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>RESCREEN · Les dernières secondes de ton écran, en une touche</title>
 <meta name="description" content="RESCREEN enregistre tes parties en continu et garde les 30 dernières secondes quand tu appuies sur Alt+F10. Gratuit, léger, pour Windows.">
-<meta property="og:title" content="RESCREEN">
-<meta property="og:description" content="Les dernières secondes de ton écran, en une touche. Gratuit, pour Windows.">
+<meta property="og:title" content="RESCREEN · Les dernières secondes de ton écran, en une touche">
+<meta property="og:description" content="RESCREEN enregistre tes parties en continu et garde les 30 dernières secondes quand tu appuies sur Alt+F10. Gratuit, léger, pour Windows.">
 <meta property="og:image" content="https://bykalry.github.io/RESCREEN-App/img/banner.png">
 <meta name="theme-color" content="#0E0F12">
-<link rel="icon" href="img/icon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="site.css">
+<link rel="icon" href="/RESCREEN-App/img/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/RESCREEN-App/site.css">
 </head>
 <body>
+<a class="skip" href="#contenu">Aller au contenu</a>
 <header class="top">
-  <a class="brand" href="./"><img src="img/logo.svg" alt="RESCREEN" width="151" height="40"></a>
-  <nav>
-    <a href="#jeux">Jeux</a>
-    <a href="#fonctions">Fonctions</a>
-    <a href="#cloud">Cloud</a>
-    <a href="#installer">Installer</a>
+  <a class="brand" href="/RESCREEN-App/"><img src="/RESCREEN-App/img/logo.svg" alt="RESCREEN, accueil" width="151" height="40"></a>
+  <nav aria-label="Pages">
+    <a href="/RESCREEN-App/fonctionnalites/">Fonctionnalités</a>
+    <a href="/RESCREEN-App/telecharger/">Télécharger</a>
+    <a href="/RESCREEN-App/faq/">FAQ</a>
+    <a href="https://rescreen-share.nameless-online.workers.dev/compte">Mon compte</a>
   </nav>
   <a class="get small" href="https://github.com/bykalry/RESCREEN-App/releases/latest/download/RESCREEN-setup.exe">Télécharger</a>
 </header>
 
-<main>
-  <section class="hero">
-    <div class="pitch">
-      <h1>Le moment est passé.<br>Ton clip, lui, est déjà là.</h1>
-      <p class="lead">RESCREEN filme ta partie en continu, en silence. Il s'est passé un truc ? <kbd>Alt</kbd> + <kbd>F10</kbd> : les 30 dernières secondes, avec le son du jeu, de Discord et ton micro, sont dans ta galerie.</p>
-      <a class="get big" href="https://github.com/bykalry/RESCREEN-App/releases/latest/download/RESCREEN-setup.exe">Télécharger RESCREEN</a>
-      <p class="meta" id="meta">Gratuit · Windows 10 et 11 · sans pub</p>
+<main id="contenu">
+<section class="hero">
+  <div class="pitch">
+    <h1>Le moment est passé.<br>Ton clip, lui, est déjà là.</h1>
+    <p class="lead">RESCREEN filme ta partie en continu, en silence. Il s'est passé un truc ? <kbd>Alt</kbd> + <kbd>F10</kbd> : les 30 dernières secondes, avec le son du jeu, de Discord et ton micro, sont dans ta galerie.</p>
+    <a class="get big" href="https://github.com/bykalry/RESCREEN-App/releases/latest/download/RESCREEN-setup.exe">Télécharger RESCREEN</a>
+    <p class="meta" data-version>Gratuit · Windows 10 et 11 · sans pub</p>
+  </div>
+  <figure class="screen">
+    <img class="game" src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172470/library_hero.jpg" alt="Apex Legends en jeu" width="1920" height="620">
+    <img class="note" src="/RESCREEN-App/img/overlay-clip.png" alt="Carte « Clip sauvegardé » de RESCREEN, par-dessus le jeu" width="309" height="72">
+    <div class="buffer" aria-hidden="true"><span class="tape"></span><span class="slice">30 s</span></div>
+    <figcaption>La boucle tourne en continu ; une touche détache les dernières secondes.</figcaption>
+  </figure>
+</section>
+
+<section class="games">
+  <h2>Il reconnaît tes jeux tout seul</h2>
+  <p class="sub">Plus de 10 000 jeux reconnus, ou par leur dossier Steam, Epic, Riot, Ubisoft, EA, Xbox, GOG ou Roblox. Seule la fenêtre du jeu est filmée : jamais ton bureau ni tes notifications.</p>
+  <ul class="shelf">
+    <li><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/header.jpg" alt="Counter-Strike 2" loading="lazy" width="460" height="215"></li>
+    <li><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172470/header.jpg" alt="Apex Legends" loading="lazy" width="460" height="215"></li>
+    <li><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2767030/header.jpg" alt="Marvel Rivals" loading="lazy" width="460" height="215"></li>
+    <li><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252950/header.jpg" alt="Rocket League" loading="lazy" width="460" height="215"></li>
+    <li><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg" alt="Dota 2" loading="lazy" width="460" height="215"></li>
+    <li><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/578080/header.jpg" alt="PUBG: Battlegrounds" loading="lazy" width="460" height="215"></li>
+    <li><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2357570/header.jpg" alt="Overwatch 2" loading="lazy" width="460" height="215"></li>
+    <li><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1085660/header.jpg" alt="Destiny 2" loading="lazy" width="460" height="215"></li>
+  </ul>
+</section>
+
+<section class="features">
+  <article>
+    <div class="text">
+      <h2>Ta galerie, rangée par jeu</h2>
+      <p>Miniature, jeu, durée et taille de chaque clip. Filtre par jeu, renomme, coupe, partage : tout se fait dans RESCREEN.</p>
+      <a class="more" href="/RESCREEN-App/fonctionnalites/">Toutes les fonctionnalités</a>
     </div>
-    <figure class="screen">
-      <img class="game" src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172470/library_hero.jpg" alt="Apex Legends en jeu" width="1920" height="620">
-      <img class="note" src="img/overlay-clip.png" alt="Carte « Clip sauvegardé » de RESCREEN, par-dessus le jeu" width="309" height="72">
-      <div class="buffer" aria-hidden="true">
-        <span class="tape"></span><span class="slice">30 s</span>
-      </div>
-      <figcaption>La boucle tourne en continu ; une touche détache les dernières secondes.</figcaption>
-    </figure>
-  </section>
-
-  <section id="jeux" class="games">
-    <h2>Il reconnaît tes jeux tout seul</h2>
-    <p class="sub">Plus de 10 000 jeux reconnus, ou par leur dossier Steam, Epic, Riot, Ubisoft, EA, Xbox, GOG ou Roblox. Seule la fenêtre du jeu est filmée : jamais ton bureau ni tes notifications.</p>
-    <ul class="shelf">
-      <li><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/header.jpg" alt="Counter-Strike 2" loading="lazy" width="460" height="215"></li>
-      <li><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172470/header.jpg" alt="Apex Legends" loading="lazy" width="460" height="215"></li>
-      <li><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2767030/header.jpg" alt="Marvel Rivals" loading="lazy" width="460" height="215"></li>
-      <li><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252950/header.jpg" alt="Rocket League" loading="lazy" width="460" height="215"></li>
-      <li><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg" alt="Dota 2" loading="lazy" width="460" height="215"></li>
-      <li><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/578080/header.jpg" alt="PUBG: Battlegrounds" loading="lazy" width="460" height="215"></li>
-      <li><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2357570/header.jpg" alt="Overwatch 2" loading="lazy" width="460" height="215"></li>
-      <li><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1085660/header.jpg" alt="Destiny 2" loading="lazy" width="460" height="215"></li>
-    </ul>
-  </section>
-
-  <section id="fonctions" class="features">
-    <article>
-      <div class="text">
-        <h2>Ta galerie, rangée par jeu</h2>
-        <p>Chaque clip a sa miniature, son jeu, sa durée et sa taille. Filtre par jeu, renomme, envoie plusieurs clips à la corbeille d'un coup. Tes captures d'écran (<kbd>Alt</kbd> + <kbd>F8</kbd>) sont au même endroit.</p>
-      </div>
-      <img src="img/galerie.jpg" alt="La galerie de RESCREEN" loading="lazy" width="1800" height="1080">
-    </article>
-    <article>
-      <div class="text">
-        <h2>Coupe sans attendre</h2>
-        <p>Le clip se lit dans RESCREEN, avec le son. Deux poignées choisissent le passage, et il est gardé en un instant, sans réencodage. Les moments marqués pendant la partie (<kbd>Alt</kbd> + <kbd>F7</kbd>) sont des traits sur la barre de lecture.</p>
-      </div>
-      <img src="img/couper.jpg" alt="Couper un clip dans RESCREEN" loading="lazy" width="1800" height="1080">
-    </article>
-    <article class="ingame">
-      <div class="text">
-        <h2>Il te répond pendant la partie</h2>
-        <p>En plein écran, Windows cache ses notifications. RESCREEN affiche ses propres cartes dans le coin de ton choix : enregistrement lancé, clip sauvegardé, pastille REC. Elles ne prennent jamais la souris et n'apparaissent pas dans tes clips.</p>
-      </div>
-      <figure class="screen small">
-        <img class="game" src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/library_hero.jpg" alt="Counter-Strike 2 en jeu" loading="lazy" width="1920" height="620">
-        <img class="note" src="img/overlay-start.png" alt="Carte « Enregistrement lancé » avec les raccourcis" loading="lazy" width="324" height="137">
-        <img class="rec" src="img/overlay-rec.png" alt="Pastille REC pendant un enregistrement" loading="lazy" width="198" height="52">
-      </figure>
-    </article>
-    <article>
-      <div class="text">
-        <h2>Partage sur Discord en un clic</h2>
-        <p>Clic droit, Partager : RESCREEN envoie le clip et copie un lien. Collé sur Discord, il s'affiche comme une vidéo, avec titre et miniature. Tes amis le regardent sans compte ni app.</p>
-      </div>
-      <img src="img/lecteur.jpg" alt="Le lecteur de clips de RESCREEN" loading="lazy" width="1800" height="1080">
-    </article>
-  </section>
-
-  <section id="cloud" class="cloud">
+    <img src="/RESCREEN-App/img/galerie.jpg" alt="La galerie de RESCREEN avec des clips d'Apex Legends, Counter-Strike 2, Marvel Rivals et Rocket League" loading="lazy" width="1800" height="1080">
+  </article>
+  <article>
     <div class="text">
       <h2>Tes clips te suivent sur tous tes PC</h2>
-      <p>Connecte-toi avec Discord, sans mot de passe. Clic droit sur un clip, Sauvegarder dans le cloud : tu le retrouves dans l'app sur n'importe quel PC, et sur ta page de compte.</p>
-      <a class="ghost" href="https://rescreen-share.nameless-online.workers.dev/compte">Ouvrir mon compte</a>
+      <p>Connecte-toi avec Discord, sans mot de passe, et sauvegarde tes meilleurs clips dans le cloud. Tu les retrouves dans l'app, sur n'importe quel PC.</p>
+      <a class="more" href="/RESCREEN-App/fonctionnalites/#cloud">Comment marche le cloud</a>
     </div>
-    <img src="img/compte.jpg" alt="Le compte Discord dans les réglages de RESCREEN" loading="lazy" width="1800" height="1080">
-  </section>
+    <img src="/RESCREEN-App/img/compte.jpg" alt="Le compte Discord d'un joueur dans les réglages de RESCREEN" loading="lazy" width="1800" height="1080">
+  </article>
+</section>
 
-  <section class="specs">
-    <h2>Léger, parce que tu joues</h2>
-    <dl>
-      <div><dt>Carte graphique</dt><dd>L'encodage passe par NVIDIA, AMD ou Intel, pas par ton processeur.</dd></div>
-      <div><dt>H.264 ou HEVC</dt><dd>HEVC fait des fichiers environ deux fois plus petits.</dd></div>
-      <div><dt>3 pistes audio</dt><dd>Le mélange, le son du PC et ton micro, chacun à part pour le montage.</dd></div>
-      <div><dt>Rien sans jeu</dt><dd>Pas de jeu ouvert, pas d'enregistrement : ni carte graphique ni disque utilisés.</dd></div>
-    </dl>
-    <img src="img/reglages.jpg" alt="Les réglages de RESCREEN" loading="lazy" width="1800" height="1080">
-  </section>
-
-  <section id="installer" class="install">
-    <h2>Prêt en une minute</h2>
-    <ol>
-      <li><strong>Télécharge</strong> RESCREEN-setup.exe (environ 35 Mo, ffmpeg inclus).</li>
-      <li><strong>Lance-le.</strong> Pas besoin de droits administrateur.</li>
-      <li><strong>Joue.</strong> Appuie sur <kbd>Alt</kbd> + <kbd>F10</kbd> quand il se passe un truc.</li>
-    </ol>
-    <a class="get big" href="https://github.com/bykalry/RESCREEN-App/releases/latest/download/RESCREEN-setup.exe">Télécharger RESCREEN</a>
-    <p class="meta">Il se met à jour tout seul, seulement quand tu ne joues pas. <a href="https://github.com/bykalry/RESCREEN-App/releases">Toutes les versions</a></p>
-  </section>
+<section class="install">
+  <h2>Prêt en une minute</h2>
+  <ol>
+    <li><strong>Télécharge</strong> RESCREEN-setup.exe (environ 35 Mo, ffmpeg inclus).</li>
+    <li><strong>Lance-le.</strong> Pas besoin de droits administrateur.</li>
+    <li><strong>Joue.</strong> Appuie sur <kbd>Alt</kbd> + <kbd>F10</kbd> quand il se passe un truc.</li>
+  </ol>
+  <a class="get big" href="https://github.com/bykalry/RESCREEN-App/releases/latest/download/RESCREEN-setup.exe">Télécharger RESCREEN</a>
+  <p class="meta"><a href="/RESCREEN-App/telecharger/">Configuration requise et toutes les versions</a></p>
+</section>
 </main>
 
 <footer>
-  <img src="img/icon.svg" alt="" width="28" height="28">
-  <p>RESCREEN est un projet indépendant. Les noms, logos et images de jeux appartiennent à leurs éditeurs ; RESCREEN n'est affilié à aucun d'eux ni à aucune autre application de capture. Les images de jeux sont chargées depuis Steam.</p>
-  <p>RESCREEN utilise <a href="https://ffmpeg.org">FFmpeg</a> (build de <a href="https://www.gyan.dev/ffmpeg/builds/">gyan.dev</a>, licence GPL v3), fourni tel quel à côté de l'app.</p>
+  <div class="cols">
+    <div>
+      <img src="/RESCREEN-App/img/logo.svg" alt="RESCREEN" width="121" height="32">
+      <p>Les dernières secondes de ton écran, en une touche. Gratuit, pour Windows.</p>
+    </div>
+    <nav aria-label="RESCREEN">
+      <h2>RESCREEN</h2>
+      <a href="/RESCREEN-App/fonctionnalites/">Fonctionnalités</a>
+      <a href="/RESCREEN-App/telecharger/">Télécharger</a>
+      <a href="/RESCREEN-App/faq/">FAQ</a>
+      <a href="https://rescreen-share.nameless-online.workers.dev/compte">Mon compte</a>
+    </nav>
+    <nav aria-label="Informations légales">
+      <h2>Légal</h2>
+      <a href="/RESCREEN-App/conditions/">Conditions d'utilisation</a>
+      <a href="/RESCREEN-App/confidentialite/">Confidentialité</a>
+      <a href="/RESCREEN-App/mentions-legales/">Mentions légales et licences</a>
+      <a href="https://github.com/bykalry/RESCREEN-App/issues">Contact</a>
+    </nav>
+  </div>
+  <p class="fine">RESCREEN est un projet indépendant, sans lien avec les éditeurs de jeux ni avec d'autres applications de capture. Les noms, logos et images de jeux appartiennent à leurs éditeurs ; ils sont chargés depuis Steam pour illustrer des jeux que RESCREEN reconnaît. Discord est une marque de Discord Inc.</p>
 </footer>
-<script src="site.js"></script>
+<script src="/RESCREEN-App/site.js"></script>
 </body>
 </html>

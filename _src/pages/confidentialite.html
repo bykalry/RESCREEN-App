@@ -1,0 +1,64 @@
+title: Confidentialité · RESCREEN
+description: Quelles données RESCREEN utilise, pourquoi, combien de temps, et comment les supprimer.
+---
+<section class="page-head">
+  <h1>Confidentialité</h1>
+  <p class="lead">En bref : tes clips restent sur ton PC. On ne garde que le strict nécessaire pour le partage et le cloud, sans pub ni mesure d'audience, et on ne vend rien.</p>
+  <p class="meta">Dernière mise à jour : 7 décembre 2026</p>
+</section>
+
+<section class="prose legal">
+  <h2>Qui est responsable</h2>
+  <p>Le développeur de RESCREEN (voir les <a href="/RESCREEN-App/mentions-legales/">mentions légales</a>). Pour toute question ou demande : <a href="https://github.com/bykalry/RESCREEN-App/issues">la page des retours</a>.</p>
+
+  <h2>Sur ton PC</h2>
+  <p>Tes clips, captures, réglages et le journal de l'application restent sur ton PC (Vidéos\RESCREEN et %APPDATA%\RESCREEN). Rien de cela n'est envoyé, sauf les clips que tu choisis de partager ou de sauvegarder dans le cloud.</p>
+
+  <h2>Ce que l'application échange avec Internet</h2>
+  <table>
+    <thead><tr><th scope="col">Avec</th><th scope="col">Pourquoi</th><th scope="col">Ce qui part</th></tr></thead>
+    <tbody>
+      <tr><td>GitHub</td><td>Chercher et télécharger les mises à jour</td><td>Rien de personnel ; ton adresse IP, comme pour toute connexion</td></tr>
+      <tr><td>Discord (serveur)</td><td>Télécharger la liste publique des jeux reconnus</td><td>Rien de personnel ; ton adresse IP</td></tr>
+      <tr><td>Discord (sur ton PC)</td><td>Afficher « Joue à … avec RESCREEN » dans ton statut, si l'option est activée</td><td>Le nom du jeu, envoyé au Discord ouvert sur ton PC</td></tr>
+      <tr><td>catbox.moe</td><td>Héberger un clip que tu partages ou sauvegardes dans le cloud</td><td>La vidéo et son nom de fichier ; elle devient publique pour qui a le lien</td></tr>
+      <tr><td>Serveur de partage RESCREEN (Cloudflare)</td><td>Page de partage, miniature, compte</td><td>La miniature du clip partagé ; pour le compte, voir plus bas</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Le compte RESCREEN</h2>
+  <p>Il est optionnel. Quand tu te connectes avec Discord, RESCREEN demande seulement l'autorisation « identify » et garde :</p>
+  <ul>
+    <li>ton identifiant Discord, ton pseudo, ton nom d'utilisateur et le lien de ta photo de profil ;</li>
+    <li>la liste des clips que tu as sauvegardés : leur lien, le jeu, la date et la taille ;</li>
+    <li>une empreinte de ta session (pas la session elle-même), pour te reconnaître.</li>
+  </ul>
+  <p>RESCREEN ne reçoit jamais ton mot de passe ni ton adresse e-mail, et ne lit ni tes messages ni tes serveurs Discord.</p>
+  <p>Pourquoi : pour te fournir le cloud que tu as demandé (exécution du service, article 6.1.b du RGPD).</p>
+
+  <h2>Combien de temps</h2>
+  <ul>
+    <li>Compte et liste de clips : jusqu'à ce que tu supprimes ton compte.</li>
+    <li>Session : un an au plus, ou jusqu'à ta déconnexion.</li>
+    <li>Miniatures des clips partagés : un an.</li>
+    <li>Vidéos sur catbox.moe : selon les règles de catbox ; RESCREEN ne peut pas les supprimer.</li>
+  </ul>
+
+  <h2>Cookies</h2>
+  <p>Ce site n'utilise aucun cookie. La page de compte utilise deux cookies indispensables, sans pistage : un pour sécuriser la connexion (10 minutes) et un pour garder ta session (un an au plus). Ils ne demandent pas de consentement.</p>
+
+  <h2>Ce site</h2>
+  <p>Il est hébergé par GitHub Pages, qui reçoit ton adresse IP pour afficher les pages. Les images de jeux sont chargées depuis les serveurs de Steam (Valve), et le numéro de la dernière version depuis GitHub : ces services reçoivent aussi ton adresse IP. Aucun outil de statistiques.</p>
+
+  <h2>Qui y a accès</h2>
+  <p>Seulement le développeur de RESCREEN et les hébergeurs qui font tourner le service : Cloudflare (serveur de partage et comptes), GitHub (site et mises à jour) et catbox.moe (vidéos partagées). Cloudflare et GitHub sont situés aux États-Unis ; les transferts sont encadrés par les garanties prévues par le RGPD (clauses contractuelles types ou Data Privacy Framework). Rien n'est vendu ni utilisé pour de la pub.</p>
+
+  <h2>Tes droits</h2>
+  <p>Tu peux accéder à tes données, les corriger, les supprimer, les récupérer ou t'opposer à leur traitement.</p>
+  <ul>
+    <li><strong>Supprimer :</strong> dans RESCREEN, onglet Compte, « Supprimer mon compte ». C'est immédiat.</li>
+    <li><strong>Voir ou récupérer :</strong> ta page <a href="https://rescreen-share.nameless-online.workers.dev/compte">Mon compte</a> montre ton profil et la liste de tes clips sauvegardés.</li>
+    <li><strong>Autre demande :</strong> <a href="https://github.com/bykalry/RESCREEN-App/issues">la page des retours</a> (sans y publier de donnée personnelle ; on te recontactera).</li>
+  </ul>
+  <p>Si tu penses que tes droits ne sont pas respectés, tu peux saisir la CNIL (<a href="https://www.cnil.fr/fr/plaintes">cnil.fr</a>).</p>
+</section>

@@ -9,7 +9,7 @@ Un enregistreur de clips pour Windows, léger, sans compte, sans pub.</p>
 
 Lance un jeu : RESCREEN le détecte et enregistre en arrière-plan. Appuie sur ton raccourci (`Alt+F10` par défaut) : les dernières secondes, avec le son du jeu, de Discord et ton micro, sont sauvées en MP4.
 
-![Accueil](img/accueil.png)
+![Accueil](img/accueil.jpg)
 
 - **Overlay en jeu** : visible même en plein écran, jamais dans tes clips.
 - **Mises à jour automatiques** : installées seulement quand tu ne joues pas.
