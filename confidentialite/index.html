@@ -30,8 +30,8 @@
 <main id="contenu">
 <section class="page-head">
   <h1>Confidentialité</h1>
-  <p class="lead">En bref : tes clips restent sur ton PC. On ne garde que le strict nécessaire pour le partage et le cloud, sans pub ni mesure d'audience, et on ne vend rien.</p>
-  <p class="meta">Dernière mise à jour : 7 décembre 2026</p>
+  <p class="lead">En bref : tes clips restent sur ton PC. On ne garde que le strict nécessaire pour le partage, le cloud et quelques statistiques d'usage (que tu peux couper), sans pub, et on ne vend rien.</p>
+  <p class="meta">Dernière mise à jour : 9 décembre 2026</p>
 </section>
 
 <section class="prose legal">
@@ -50,6 +50,7 @@
       <tr><td>Discord (sur ton PC)</td><td>Afficher « Joue à … avec RESCREEN » dans ton statut, si l'option est activée</td><td>Le nom du jeu, envoyé au Discord ouvert sur ton PC</td></tr>
       <tr><td>catbox.moe</td><td>Héberger un clip que tu partages ou sauvegardes dans le cloud</td><td>La vidéo et son nom de fichier ; elle devient publique pour qui a le lien</td></tr>
       <tr><td>Serveur de partage RESCREEN (Cloudflare)</td><td>Page de partage, miniature, compte</td><td>La miniature du clip partagé ; pour le compte, voir plus bas</td></tr>
+      <tr><td>Serveur de partage RESCREEN, puis Discord</td><td>Statistiques d'usage, si l'option est activée</td><td>Voir « Statistiques d'usage » plus bas</td></tr>
     </tbody>
   </table>
 
@@ -63,11 +64,23 @@
   <p>RESCREEN ne reçoit jamais ton mot de passe ni ton adresse e-mail, et ne lit ni tes messages ni tes serveurs Discord.</p>
   <p>Pourquoi : pour te fournir le cloud que tu as demandé (exécution du service, article 6.1.b du RGPD).</p>
 
+  <h2>Statistiques d'usage</h2>
+  <p>Pour savoir si RESCREEN marche bien et combien de personnes l'utilisent, l'application envoie un court message quand elle se lance, quand tu sauvegardes un clip, lances un enregistrement, crées un lien de partage, te connectes avec Discord, ou quand une de ces actions échoue. Chaque message contient seulement :</p>
+  <ul>
+    <li>le nom de l'événement (par exemple « clip sauvegardé ») et la version de RESCREEN ;</li>
+    <li>si tu es connecté : ton identifiant Discord, ton pseudo et ton nom d'utilisateur, lus par le serveur depuis ton compte RESCREEN ;</li>
+    <li>sinon : un identifiant d'installation tiré au hasard sur ton PC (fichier installation.txt dans %APPDATA%\RESCREEN), sans lien avec ton identité.</li>
+  </ul>
+  <p>Jamais de nom de fichier, de chemin, de nom de jeu, de contenu de clip ni de donnée sur ton PC. Le serveur de partage vérifie chaque message (champs autorisés, taille, nombre d'envois) et le relaie dans un salon Discord privé que seul le développeur lit ; ton adresse IP sert seulement à limiter le nombre d'envois et n'est pas gardée.</p>
+  <p><strong>Pour couper :</strong> dans RESCREEN, Réglages &gt; Application &gt; Confidentialité, « Statistiques d'usage ». Plus rien n'est envoyé dès que tu enregistres le réglage. Tu peux aussi supprimer le fichier installation.txt.</p>
+  <p>Pourquoi : améliorer et corriger RESCREEN (intérêt légitime, article 6.1.f du RGPD). Tu peux t'y opposer à tout moment avec le réglage ci-dessus.</p>
+
   <h2>Combien de temps</h2>
   <ul>
     <li>Compte et liste de clips : jusqu'à ce que tu supprimes ton compte.</li>
     <li>Session : un an au plus, ou jusqu'à ta déconnexion.</li>
     <li>Miniatures des clips partagés : un an.</li>
+    <li>Statistiques d'usage : 13 mois au plus dans le salon Discord privé.</li>
     <li>Vidéos sur catbox.moe : selon les règles de catbox ; RESCREEN ne peut pas les supprimer.</li>
   </ul>
 
@@ -78,7 +91,7 @@
   <p>Il est hébergé par GitHub Pages, qui reçoit ton adresse IP pour afficher les pages. Les images de jeux sont chargées depuis les serveurs de Steam (Valve), et le numéro de la dernière version depuis GitHub : ces services reçoivent aussi ton adresse IP. Aucun outil de statistiques.</p>
 
   <h2>Qui y a accès</h2>
-  <p>Seulement le développeur de RESCREEN et les hébergeurs qui font tourner le service : Cloudflare (serveur de partage et comptes), GitHub (site et mises à jour) et catbox.moe (vidéos partagées). Cloudflare et GitHub sont situés aux États-Unis ; les transferts sont encadrés par les garanties prévues par le RGPD (clauses contractuelles types ou Data Privacy Framework). Rien n'est vendu ni utilisé pour de la pub.</p>
+  <p>Seulement le développeur de RESCREEN et les hébergeurs qui font tourner le service : Cloudflare (serveur de partage et comptes), GitHub (site et mises à jour), catbox.moe (vidéos partagées) et Discord (salon privé des statistiques d'usage). Cloudflare, GitHub et Discord sont situés aux États-Unis ; les transferts sont encadrés par les garanties prévues par le RGPD (clauses contractuelles types ou Data Privacy Framework). Rien n'est vendu ni utilisé pour de la pub.</p>
 
   <h2>Tes droits</h2>
   <p>Tu peux accéder à tes données, les corriger, les supprimer, les récupérer ou t'opposer à leur traitement.</p>
