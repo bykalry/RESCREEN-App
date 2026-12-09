@@ -72,7 +72,7 @@
     <li>si tu es connecté : ton identifiant Discord, ton pseudo, ton nom d'utilisateur et ta photo de profil, avec un résumé des clips sauvegardés dans ton cloud (nombre, taille totale, date du dernier, et les jeux clippés avec leur nombre de clips), lus par le serveur depuis ton compte RESCREEN ;</li>
     <li>sinon : un identifiant d'installation tiré au hasard sur ton PC (fichier installation.txt dans %APPDATA%\RESCREEN), sans lien avec ton identité.</li>
   </ul>
-  <p>Jamais de nom de fichier, de chemin, de contenu de clip ni d'autre donnée de ton PC. Les noms de jeux sont ceux que RESCREEN affiche dans ta galerie (le jeu détecté, ou le sous-dossier de jeu). Le serveur de partage vérifie chaque message (champs autorisés, taille, nombre d'envois) et le relaie dans un salon Discord privé que seul le développeur lit ; ton adresse IP sert seulement à limiter le nombre d'envois et n'est pas gardée.</p>
+  <p>Jamais de nom de fichier, de chemin, de contenu de clip ni d'autre donnée de ton PC. Les noms de jeux sont ceux que RESCREEN affiche dans ta galerie (le jeu détecté, ou le sous-dossier de jeu). Le serveur de partage vérifie chaque message (champs autorisés, taille, nombre d'envois) puis l'enregistre dans sa base de données (Cloudflare D1), consultée uniquement par le développeur depuis un tableau de bord protégé, et le relaie dans un salon Discord privé que seul le développeur lit ; ton adresse IP sert seulement à limiter le nombre d'envois et n'est pas gardée.</p>
   <p><strong>Pour couper :</strong> dans RESCREEN, Réglages &gt; Application &gt; Confidentialité, « Statistiques d'usage ». Plus rien n'est envoyé dès que tu enregistres le réglage. Tu peux aussi supprimer le fichier installation.txt.</p>
   <p>Pourquoi : améliorer et corriger RESCREEN (intérêt légitime, article 6.1.f du RGPD). Tu peux t'y opposer à tout moment avec le réglage ci-dessus.</p>
 
@@ -81,7 +81,7 @@
     <li>Compte et liste de clips : jusqu'à ce que tu supprimes ton compte.</li>
     <li>Session : un an au plus, ou jusqu'à ta déconnexion.</li>
     <li>Miniatures des clips partagés : un an.</li>
-    <li>Statistiques d'usage : 13 mois au plus dans le salon Discord privé.</li>
+    <li>Statistiques d'usage : 13 mois au plus ; la base de données efface automatiquement chaque jour les événements de plus de 13 mois, et le salon Discord privé est vidé au même rythme.</li>
     <li>Vidéos sur catbox.moe : selon les règles de catbox ; RESCREEN ne peut pas les supprimer.</li>
   </ul>
 
